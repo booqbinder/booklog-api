@@ -2,9 +2,9 @@
   "name": "chpdesign/booklog-api",
   "description": "Booklog api library",
   "require": {
-    "php": ">=7.2.0",
+    "php": "^8.4.18",
     "ext-json": "*",
-    "guzzlehttp/guzzle": "^6.3"
+    "guzzlehttp/guzzle": "^7.8"
   },
   "autoload": {
     "psr-4": {
